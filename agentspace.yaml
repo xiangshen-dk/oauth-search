@@ -1,0 +1,3 @@
+name: oauth_search
+display_name: oauth_search
+description: An ADK agent with Vertex AI search
