@@ -52,7 +52,7 @@ This example serves as a reference implementation for organizations looking to b
    - `AS_APP`: Your Agentspace app ID
    - `AUTH_ID`: OAuth authorization ID
    - `OAUTH_CLIENT_ID`, `OAUTH_CLIENT_SECRET`: OAuth credentials
-   - `VERTEX_SEARCH_ENGINE_ID`: Your Vertex AI Search engine ID (see Vertex AI Search Configuration below)
+   - `VERTEX_SEARCH_ENGINE_ID`: Your Vertex AI Search engine ID (same as AS_APP - see Vertex AI Search Configuration below)
 
    **Note on `STAGING_BUCKET`:** By default, the deployment script will create a staging bucket for you. If you want to use an existing bucket, you can specify it in the `.env` file.
 
